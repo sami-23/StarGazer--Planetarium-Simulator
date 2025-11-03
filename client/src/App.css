@@ -1,0 +1,7 @@
+.App {
+  text-align: center;
+}
+
+.Home, .Explore, .TimeTravel {
+  margin: 20px;
+}

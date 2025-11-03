@@ -1,0 +1,21 @@
+{
+  "name": "stargazer-planetarium-simulator",
+  "version": "1.0.0",
+  "description": "A web-based interactive planetarium built using the MERN stack.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "cd client && npm start",
+    "server": "nodemon server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd client && npm install"
+  },
+  "author": "Author Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^0.21.1",
+    "express": "^4.17.1",
+    "mongoose": "^5.12.3",
+    "concurrently": "^5.3.0"
+  }
+}
